@@ -135,7 +135,7 @@ Young501501
 </blockquote>
 
 <p>
-  <strong>Junxia Wang</strong> · Partner, Shanghai Fanci<br>
+  <strong>Junxia Wang</strong> · Partner and Executive, Shanghai Fanci<br>
   21 July 2026 · Full-Stack Engineer reference
 </p>
 
