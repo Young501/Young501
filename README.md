@@ -27,7 +27,27 @@
 </p>
 <p align="center">Applied AI · AI agents · Business automation · Full-stack engineering</p>
 
-<!-- Add the Engineering Case Studies link when the reviewed repository is public. -->
+## Selected Engineering Reflections
+
+These reflections document my contributions, engineering decisions and verified outcomes across commercial work and a client-sponsored capstone.
+
+**Start here**
+
+| Project | Engineering focus |
+| --- | --- |
+| [UntappedMe — Seven AI](https://github.com/Young501/untappedme-reflection/blob/main/docs/seven-ai.md) | Model-led retrieval, bounded recommendations and conversation consistency |
+| [Enterprise Document Automation](https://github.com/Young501/document-automation-reflection) | Repeatable desktop workflows, document conversion and archive merging |
+| [Operations Management Portal](https://github.com/Young501/operations-portal-reflection) | Batch intake, ambiguity handling, duplicate protection and end-to-end delivery |
+| [Enterprise CRM](https://github.com/Young501/enterprise-crm-reflection) | Financial state, reconciliation and safe correction of derived records |
+
+**More engineering work**
+
+- [Website & Membership Platform](https://github.com/Young501/website-membership-reflection) — public services, pricing workflows and private member downloads; paired with the Operations Portal.
+- [UntappedMe — Learning Centre](https://github.com/Young501/untappedme-reflection/blob/main/docs/learning-centre.md) — course publication, progress, resuming lessons and assessment state.
+- [UniConnected](https://github.com/Young501/uniconnected-reflection) — client-sponsored capstone, messaging and explainable recommendations.
+- [Detective Games](https://github.com/Young501/detective-games-reflection) and [Game Admin](https://github.com/Young501/game-admin-reflection) — player interaction state and staff-managed game content.
+
+Each repository has an engineering reflection and a detailed engineering work log. Commercial ticket IDs were assigned retrospectively; the capstone retains the original team issue IDs. Implementation, merge and deployment are distinguished.
 
 ## Tech Stack
 
