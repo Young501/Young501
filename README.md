@@ -27,12 +27,6 @@
 </p>
 <p align="center">Applied AI · AI agents · Business automation · Full-stack engineering</p>
 
-## Selected Engineering Reflections
-
-**[Seven AI](https://github.com/Young501/untappedme-reflection/blob/main/docs/seven-ai.md)** · **[Document Automation](https://github.com/Young501/document-automation-reflection)**\
-[Learning Centre](https://github.com/Young501/untappedme-reflection/blob/main/docs/learning-centre.md) · [Detective Games](https://github.com/Young501/detective-games-reflection) · [Game Admin](https://github.com/Young501/game-admin-reflection) · [UniConnected](https://github.com/Young501/uniconnected-reflection)\
-[Website & Membership](https://github.com/Young501/website-membership-reflection) · [Operations Portal](https://github.com/Young501/operations-portal-reflection) · [Enterprise CRM](https://github.com/Young501/enterprise-crm-reflection)
-
 ## Tech Stack
 
 <p>
