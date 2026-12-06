@@ -11,7 +11,6 @@
 
 <p>
   <a href="mailto:yangzechenau@gmail.com"><img src="assets/link-email.png" width="92" height="29" alt="Email Zechen"></a>
-  <a href="tel:+61493495813"><img src="assets/link-phone.png" width="90" height="29" alt="Call Zechen"></a>
   <a href="https://www.linkedin.com/in/zechen-yang-111236259/"><img src="assets/link-linkedin.png" width="100" height="29" alt="Connect on LinkedIn"></a>
   <a href="https://www.instagram.com/young501501/"><img src="assets/link-instagram.png" width="112" height="29" alt="Find Zechen on Instagram"></a>
   <a href="https://zechenportfolio-zechens-projects.vercel.app/contact"><img src="assets/link-website.png" width="112" height="29" alt="More contact options on Zechen’s website"></a>
@@ -24,6 +23,17 @@
 
 ```text
 Young501501
+```
+
+</details>
+
+<details>
+  <summary><img src="assets/link-phone.png" width="90" height="29" alt="Phone"></summary>
+
+  Phone number
+
+```text
++61 493 495 813
 ```
 
 </details>
