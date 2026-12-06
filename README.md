@@ -8,24 +8,12 @@
 
 ## Contact
 
-**[Email](mailto:yangzechenau@gmail.com)** · **[LinkedIn](https://www.linkedin.com/in/zechen-yang-111236259/)** · **[Instagram](https://www.instagram.com/young501501/)** · **[Website](https://zechenportfolio-zechens-projects.vercel.app/contact)**
-
-<details>
-  <summary><strong>WeChat and phone</strong></summary>
-
-**WeChat ID**
-
-```
-Young501501
-```
-
-**Phone**
-
-```
-+61 493 495 813
-```
-
-</details>
+<p>
+  <a href="mailto:yangzechenau@gmail.com"><img src="assets/link-email.png" width="92" height="29" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/zechen-yang-111236259/"><img src="assets/link-linkedin.png" width="100" height="29" alt="LinkedIn"></a>
+  <a href="https://www.instagram.com/young501501/"><img src="assets/link-instagram.png" width="112" height="29" alt="Instagram"></a>
+  <a href="https://zechenportfolio-zechens-projects.vercel.app/contact"><img src="assets/link-website.png" width="112" height="29" alt="Website"></a>
+</p>
 
 ## About Me
 
