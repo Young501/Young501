@@ -82,16 +82,6 @@
   <img src="assets/tech-mysql.png" height="30" alt="MySQL">
 </p>
 
-<details>
-  <summary><strong>MySQL · 3 Oracle certifications</strong></summary>
-
-  <ul>
-    <li>Oracle Certified Professional, MySQL 8.0 Database Administrator</li>
-    <li>MySQL HeatWave Implementation Certified Associate Rel 1</li>
-    <li>MySQL Implementation Certified Associate</li>
-  </ul>
-</details>
-
 <p>
   <strong>Version control and cloud</strong><br>
   <img src="assets/tech-git.png" height="30" alt="Git">
