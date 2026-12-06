@@ -151,4 +151,4 @@ Young501501
   <img alt="Public GitHub snapshot, 7 December 2025 to 5 December 2026. 208 contributions on 32 active days and 7 public repositories." src="assets/profile-activity.png">
 </picture>
 
-[Current contribution activity](https://github.com/Young501#js-contribution-activity) · [Public repositories](https://github.com/Young501?tab=repositories)
+[Current contribution activity](https://github.com/Young501#js-contribution-activity-description) · [Public repositories](https://github.com/Young501?tab=repositories)
